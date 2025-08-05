@@ -1,0 +1,12 @@
+h1{
+    background-color: rgb(105, 229, 33);
+}li{background-color: rgb(22, 232, 109);}
+ol{
+    background-color: rgb(16, 191, 113);
+}text{background-color: chartreuse;}
+li text{background-color: ;}
+marquee{
+    background-color: cornflowerblue;
+}marquee{
+    text-transform: uppercase;
+}
